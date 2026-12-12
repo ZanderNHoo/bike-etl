@@ -1,0 +1,23 @@
+[project]
+name = "bike-etl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ZanderNHoo", email = "add3ss@virginia.edu" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+    "pymongo>=4.20.3",
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+bike-etl = "bike_etl:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+[tool.pytest.ini_options]
+pythonpath = ["."]
